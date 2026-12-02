@@ -1,0 +1,82 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ cấu hình trộn 200 ảnh synth, thêm augmentation đơn giản fliplr và hsv_v để tăng đa dạng góc nhìn và độ sáng.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_v": 0.4
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 322,
+  "labels": "5479322b5aed",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 28,
+        "tp": 7,
+        "fp": 4,
+        "ap50": 37.8,
+        "recall": 25.0,
+        "precision": 63.6
+      },
+      "car": {
+        "support": 105,
+        "tp": 66,
+        "fp": 21,
+        "ap50": 68.9,
+        "recall": 62.9,
+        "precision": 75.9
+      },
+      "all": {
+        "support": 133,
+        "tp": 73,
+        "fp": 25,
+        "ap50": 53.4,
+        "recall": 54.9,
+        "precision": 74.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 99.5,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 45,
+        "fp": 2,
+        "ap50": 99.5,
+        "recall": 93.8,
+        "precision": 95.7
+      }
+    }
+  }
+}

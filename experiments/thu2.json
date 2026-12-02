@@ -1,0 +1,11 @@
+{
+  "note": "Giảm synth.count xuống 100 để kiểm tra tỷ lệ trộn ít synthetic hơn có giữ hoặc tăng AP50 không.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
+

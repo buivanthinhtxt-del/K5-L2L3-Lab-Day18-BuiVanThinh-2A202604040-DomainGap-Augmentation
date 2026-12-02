@@ -1,0 +1,87 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Dùng style FDA lên ảnh synth và dán thêm person offline kết hợp mosaic để giảm domain gap và tăng recall person.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda",
+      "paste_person": 2
+    },
+    "iterations": 500,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 200
+  },
+  "device": "0",
+  "train_seconds": 393,
+  "labels": "5479322b5aed",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 28,
+        "tp": 6,
+        "fp": 4,
+        "ap50": 25.8,
+        "recall": 21.4,
+        "precision": 60.0
+      },
+      "car": {
+        "support": 105,
+        "tp": 61,
+        "fp": 15,
+        "ap50": 66.3,
+        "recall": 58.1,
+        "precision": 80.3
+      },
+      "all": {
+        "support": 133,
+        "tp": 67,
+        "fp": 19,
+        "ap50": 46.0,
+        "recall": 50.4,
+        "precision": 77.9
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 99.5,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}

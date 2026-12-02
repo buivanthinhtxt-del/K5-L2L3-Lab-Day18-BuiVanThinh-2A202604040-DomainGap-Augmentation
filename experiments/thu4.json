@@ -1,0 +1,11 @@
+{
+  "note": "Dùng style FDA lên ảnh synth và dán thêm person offline kết hợp mosaic để giảm domain gap và tăng recall person.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 0.5, "mosaic": 0.5},
+  "offline": {"copies": 1, "apply_to": "synth", "style": "fda", "paste_person": 2},
+  "iterations": 500,
+  "imgsz": 480,
+  "freeze": 10
+}
+

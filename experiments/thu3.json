@@ -1,0 +1,11 @@
+{
+  "note": "Từ cấu hình trộn 200 ảnh synth, thêm augmentation đơn giản fliplr và hsv_v để tăng đa dạng góc nhìn và độ sáng.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 0.5, "hsv_v": 0.4},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
+
